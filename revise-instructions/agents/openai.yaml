@@ -1,0 +1,4 @@
+interface:
+  display_name: "Revise Instructions"
+  short_description: "Edit prose files by replacing conflicting or stale text."
+  default_prompt: "Revise an existing textual file by removing contradictions first, editing existing text in place, and adding new text only if needed."
